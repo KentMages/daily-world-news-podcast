@@ -9,7 +9,7 @@
     <description>A daily news briefing with a US and Chicago focus, hosted by Trixie and Alex. New episode every morning.</description>
     <language>en-us</language>
     <copyright>© 2026 Kent Mages</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 07:52:00 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:53:32 -0600</lastBuildDate>
     <itunes:author>Trixie and Alex</itunes:author>
     <itunes:summary>A daily news briefing with a US and Chicago focus, hosted by Trixie and Alex. New episode every morning.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -20,6 +20,15 @@
       <title>Daily World News</title>
       <link>https://kentmages.github.io/daily-world-news-podcast/</link>
     </image>
+    <item>
+      <title>Daily World News — Thursday, December 31, 2026</title>
+      <description>Trixie and Alex close out 2026 with the Ukraine New Year truce and prisoner swap, the dispute over US-Cuba talks, tanker fires in Hormuz, and Chicago's New Year's Eve bridge closures, free transit, and weather.</description>
+      <pubDate>Thu, 31 Dec 2026 07:53:32 -0600</pubDate>
+      <enclosure url="https://kentmages.github.io/daily-world-news-podcast/2026-12-31.mp3" length="15693558" type="audio/mpeg"/>
+      <guid isPermaLink="false">dwn-2026-12-31</guid>
+      <itunes:duration>14:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Daily World News — Wednesday, December 30, 2026</title>
       <description>US and Chicago headlines for Wednesday, December 30, 2026.</description>
